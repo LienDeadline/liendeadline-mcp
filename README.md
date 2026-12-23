@@ -11,6 +11,8 @@
   <a href="https://github.com/LienDeadline/liendeadline-mcp/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-liendeadline-liendeadline-mcp-91933034/badge.svg)](https://www.tensorblock.co/mcp/servers/github-liendeadline-liendeadline-mcp-91933034)
+
 [![LienDeadline MCP server](https://mcprush.com/badge/liendeadline-mcp/card.svg)](https://mcprush.com/to/liendeadline-mcp?ref=badge)
 
 **Ask your AI assistant when your preliminary notice and mechanics lien deadlines fall, and get the statute behind every date.**
